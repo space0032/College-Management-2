@@ -1,18 +1,22 @@
-# 🎓 College Management System
+# 🎓 CampusOne — College Management System
 
 > A comprehensive, enterprise-grade college management platform with dual desktop & web interfaces, role-based access control, and 50+ integrated modules. Built with Java, JavaFX, React, and PostgreSQL.
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Online-brightgreen?style=flat-square&logo=netlify)](https://merry-pothos-678398.netlify.app/)
 [![Java](https://img.shields.io/badge/Java-17+-orange?style=flat-square&logo=java)](https://www.oracle.com/java/)
 [![JavaFX](https://img.shields.io/badge/JavaFX-17+-blue?style=flat-square)](https://gluonhq.com/products/javafx/)
 [![React](https://img.shields.io/badge/React-18+-61DAFB?style=flat-square&logo=react)](https://react.dev/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15+-336791?style=flat-square&logo=postgresql)](https://www.postgresql.org/)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
+> 🌐 **Live Demo:** [merry-pothos-678398.netlify.app](https://merry-pothos-678398.netlify.app/) · **Login:** `admin` / `admin123`
+
 ---
 
 ## 📋 Table of Contents
 
 - [Overview](#overview)
+- [Live Demo](#-live-demo)
 - [Key Features](#key-features)
 - [Architecture](#architecture)
 - [Tech Stack](#tech-stack)
@@ -26,7 +30,7 @@
 
 ## 🎯 Overview
 
-College Management System is a full-featured institutional management platform designed to streamline operations across administrative, academic, and student lifecycle management. It provides:
+CampusOne is a full-featured institutional management platform designed to streamline operations across administrative, academic, and student lifecycle management. It provides:
 
 - **Dual Interface Architecture**: Desktop (JavaFX) and Web (React) with complete feature parity
 - **50+ Integrated Modules**: Covering academics, campus facilities, student life, and utilities
@@ -34,6 +38,24 @@ College Management System is a full-featured institutional management platform d
 - **Enterprise-Ready**: Custom migrations, RESTful APIs, optimized queries, and comprehensive security
 
 **Perfect for**: Small to large educational institutions, colleges, universities, and training centers.
+
+---
+
+## 🌐 Live Demo
+
+Try the hosted web application — no installation required:
+
+**🔗 https://merry-pothos-678398.netlify.app/**
+
+| Field | Value |
+|-------|-------|
+| **URL** | https://merry-pothos-678398.netlify.app/ |
+| **Username** | `admin` |
+| **Password** | `admin123` |
+
+> ℹ️ This is a test account with full **Admin** access. Demo data may be reset periodically — please don't store sensitive information.
+>
+> See the [Default Credentials](#-default-credentials) table for Faculty and Student test accounts.
 
 ---
 
@@ -74,7 +96,7 @@ Finance       → Fee collection, ledger management
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│                    College Management System                     │
+│                    CampusOne — College Management System        │
 ├─────────────────────────────────────────────────────────────────┤
 │                                                                  │
 │  ┌──────────────────┐          ┌──────────────────────────────┐ │
@@ -160,6 +182,8 @@ Finance       → Fee collection, ledger management
 
 ## 🚀 Quick Start
 
+> 💡 In a hurry? Try the [Live Demo](https://merry-pothos-678398.netlify.app/) instead of running locally.
+
 ### Prerequisites
 ```
 ✓ Java JDK 17+
@@ -220,7 +244,7 @@ Visit `http://localhost:3000` in your browser.
 
 ## 🔑 Default Credentials
 
-> These are for testing/demo purposes. Change them immediately in production.
+> These are for testing/demo purposes. Change them immediately in production. The `admin` account works on the [Live Demo](https://merry-pothos-678398.netlify.app/) as well.
 
 | Role | Username | Password | Notes |
 |------|----------|----------|-------|
